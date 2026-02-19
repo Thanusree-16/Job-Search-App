@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Search App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>💼 Job Search App</h1>
+
+    <div class="filters">
+        <input type="text" id="keyword" placeholder="Search job title...">
+
+        <select id="category">
+            <option value="">All Categories</option>
+            <option value="software-dev">Software Development</option>
+            <option value="design">Design</option>
+            <option value="marketing">Marketing</option>
+        </select>
+
+        <button onclick="searchJobs()">Search</button>
+    </div>
+
+    <div id="jobsContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
